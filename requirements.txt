@@ -1,0 +1,14 @@
+text
+# Python >= 3.13
+
+# Notebooks
+jupyterlab>=4.0
+ipykernel>=6.0
+
+# Dados e ciência de dados
+numpy>=1.26
+pandas>=2.0
+scipy>=1.11
+matplotlib>=3.8
+seaborn>=0.13
+scikit-learn>=1.4
